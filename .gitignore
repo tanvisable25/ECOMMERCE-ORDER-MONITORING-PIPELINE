@@ -1,0 +1,28 @@
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Secrets and credentials
+profiles.yml
+*.p8
+*.pem
+*.key
+*.pub
+*.env
+
+# dbt generated files
+dbt_ecommerce/target/
+dbt_ecommerce/logs/
+dbt_ecommerce/dbt_packages/
+
+# Power BI temporary files
+*.tmp
+*.bak
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
